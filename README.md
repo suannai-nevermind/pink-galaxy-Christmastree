@@ -4,7 +4,7 @@ A one-file web page: a glowing particle Christmas tree that you build with hand 
 
 一个单文件网页：对着手机前置摄像头做手势，一步步唤醒、长大、点亮一棵粉色发光粒子圣诞树，自带合成音效和录屏功能。
 
-Made in December 2026 by Lin with Claude. · 2026 年 12 月，Lin 与 Claude 一起完成。
+Made in December 2026 by Lin with Claude. · 2026 年 12 月，Suannai 与 Claude 一起完成。
 
 ---
 
